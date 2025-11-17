@@ -23,7 +23,7 @@ const config: runtime.GetPrismaClientConfig = {
       "value": "prisma-client"
     },
     "output": {
-      "value": "D:\\Test\\test-monorepo\\packages\\database\\generated\\client",
+      "value": "D:\\repo\\test-monorepo\\packages\\database\\generated\\client",
       "fromEnvVar": null
     },
     "config": {
@@ -37,7 +37,7 @@ const config: runtime.GetPrismaClientConfig = {
       }
     ],
     "previewFeatures": [],
-    "sourceFilePath": "D:\\Test\\test-monorepo\\packages\\database\\prisma\\schema.prisma",
+    "sourceFilePath": "D:\\repo\\test-monorepo\\packages\\database\\prisma\\schema.prisma",
     "isCustomOutput": true
   },
   "relativePath": "../../prisma",
